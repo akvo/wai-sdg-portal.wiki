@@ -1,6 +1,3 @@
-# wai-ethiopia
-Wash Dataportal for WAI Ethiopia
-
 [![Build Status](https://akvo.semaphoreci.com/badges/wai-ethiopia/branches/main.svg?style=shields)](https://akvo.semaphoreci.com/projects/wai-ethiopia) [![Repo Size](https://img.shields.io/github/repo-size/akvo/wai-ethiopia)](https://img.shields.io/github/repo-size/akvo/wai-ethiopia) [![Languages](https://img.shields.io/github/languages/count/akvo/wai-ethiopia
 )](https://img.shields.io/github/languages/count/akvo/wai-ethiopia
 ) [![Issues](https://img.shields.io/github/issues/akvo/wai-ethiopia
